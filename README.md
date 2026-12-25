@@ -538,6 +538,7 @@
 | [0204-count-primes](https://github.com/AyushKirtiSingh/DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/AyushKirtiSingh/DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AyushKirtiSingh/DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/AyushKirtiSingh/DSA/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/AyushKirtiSingh/DSA/tree/master/0326-power-of-three) |
 | [0367-valid-perfect-square](https://github.com/AyushKirtiSingh/DSA/tree/master/0367-valid-perfect-square) |
 | [0412-fizz-buzz](https://github.com/AyushKirtiSingh/DSA/tree/master/0412-fizz-buzz) |
@@ -1217,4 +1218,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/AyushKirtiSingh/DSA/tree/master/0207-course-schedule) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AyushKirtiSingh/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
