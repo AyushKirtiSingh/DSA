@@ -1,3 +1,33 @@
+// class Solution {
+// public:
+//     vector<int> searchRange(vector<int>& nums, int target) {
+//         int first = -1;
+//         int last = -1;
+
+//         for(int i=0;i<nums.size();i++){
+//             if(nums[i]==target){
+//                 first = i;
+//                 break;
+//             }
+//         }
+
+//         if(first==nums.size()-1){
+//             last = first;
+//             return{first,last};
+//         }
+
+//         for(int i=first;i<nums.size();i++){
+//             if((nums[i]==target && i==nums.size()-1) || nums[i]!=nums[i+1]){
+//                 last = i;
+//                 break;
+//             }
+//         }
+
+//         return {first,last};
+//     }
+// };
+
+
 class Solution {
 public:
     int firstoccurenceindex(vector<int>& nums, int target) {
@@ -66,3 +96,5 @@ vector<int> searchRange(vector<int>& nums, int target) {
         
 
        
+
+
