@@ -918,6 +918,7 @@
 | ------- |
 | [0207-course-schedule](https://github.com/AyushKirtiSingh/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/AyushKirtiSingh/DSA/tree/master/0210-course-schedule-ii) |
+| [1791-find-center-of-star-graph](https://github.com/AyushKirtiSingh/DSA/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/AyushKirtiSingh/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/AyushKirtiSingh/DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Stack
